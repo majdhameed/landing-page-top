@@ -1,0 +1,46 @@
+body{
+    margin:0;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+
+}
+
+.section{
+    justify-content: center;
+    padding-left: 200px;
+    padding-right: 200px;
+    margin: 0px;
+}
+
+.top{
+    background-color: #1F2937;
+    height: 800px;
+
+}
+
+.header{
+    color: white;
+    display: flex;
+    height: 50px;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between
+}
+
+.links{
+    display: flex;
+    gap:10px
+}
+
+.intro{
+    display: flex;
+    height: 750px;
+    flex:1;
+    align-items: center;
+}
+
+.introtext{
+    color: aliceblue;
+}

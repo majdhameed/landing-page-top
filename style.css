@@ -1,46 +1,83 @@
-body{
+body {
     margin:0;
-}
-.container{
-    display: flex;
-    flex-direction: column;
-
+    margin-top: 0;
+    padding: 0;
+    width: 100%;
 }
 
-.section{
-    justify-content: center;
-    padding-left: 200px;
-    padding-right: 200px;
-    margin: 0px;
-}
-
-.top{
-    background-color: #1F2937;
-    height: 800px;
-
-}
-
-.header{
-    color: white;
-    display: flex;
+.header {
+    background-color: hsl(215, 55%, 10%);
     height: 50px;
-    flex-wrap: wrap;
+    display: flex;
     align-items: center;
-    justify-content: space-between
+    padding: 0px 200px;
+    justify-content: space-between;
 }
 
-.links{
+.header h2{
+    color:white;
+    font-weight: 700;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 32px;
+}
+
+.nav-links{
     display: flex;
-    gap:10px
+    gap:20px
+}
+
+.nav-links a{
+    color: white;
+    font-size: 18px;
+    text-emphasis: none;
+    text-decoration: none;
 }
 
 .intro{
+    height:500px;
+    background-color: hsl(215, 55%, 10%);
     display: flex;
-    height: 750px;
-    flex:1;
     align-items: center;
+    padding: 0px 200px;
+    justify-content: space-between;
+    gap: 50px
 }
 
-.introtext{
-    color: aliceblue;
+.intro div{
+    flex:1;
+}
+
+.intro-text h1, .intro-text p{
+    color:white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.intro-text h1{
+    font-size: 48px;
+    font-weight: bolder;
+}
+
+.intro-text p{
+    font-size: 20px;
+}
+
+.intro-text button{
+    background-color:rgb(32, 84, 84);
+    border: none;
+    font-size: 24px;
+    color: white;
+    padding: 5px 20px;
+ 
+   border-radius: 15px;
+}
+
+.intro .image{
+    overflow: hidden;
+}
+
+.intro .image img{
+  width: 100%;
+  height: 80%;
+  object-fit: cover; /* Crops the image to fit the container */
+  object-position: center; /* Centers the focus of the crop */
 }
